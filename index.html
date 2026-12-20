@@ -75,16 +75,21 @@
     }
 
     .emblem-wrap {
-      width: 78px;
-      height: 78px;
-      margin: 0 auto 12px;
+      width: 102px;
+      height: 102px;
+      margin: 0 auto 14px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(212, 175, 55, 0.16), rgba(10, 10, 12, 0.95));
-      border: 1px solid rgba(212, 175, 55, 0.45);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 0 24px rgba(212, 175, 55, 0.18);
+      overflow: hidden;
+      background: #070708;
+      border: 1.5px solid rgba(212, 175, 55, 0.55);
+      box-shadow: 0 0 26px rgba(212, 175, 55, 0.24);
+    }
+
+    .logo-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
 
     .badge {
@@ -318,23 +323,8 @@
   <div class="container">
     <!-- الترويسة -->
     <div class="header">
-      <div class="emblem-wrap" aria-hidden="true">
-        <svg width="44" height="44" viewBox="0 0 64 64" fill="none">
-          <defs>
-            <linearGradient id="goldGrad" x1="10" y1="6" x2="54" y2="58" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#FFF2C2"/>
-              <stop offset="50%" stop-color="#D4AF37"/>
-              <stop offset="100%" stop-color="#9A7618"/>
-            </linearGradient>
-            <linearGradient id="silverGrad" x1="30" y1="10" x2="48" y2="32" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#FFFFFF"/>
-              <stop offset="100%" stop-color="#B8BEC7"/>
-            </linearGradient>
-          </defs>
-          <path d="M35 8C24 12 22 25 32 34C41 42 39 53 26 56" stroke="url(#goldGrad)" stroke-width="3.6" stroke-linecap="round"/>
-          <path d="M29 12C19 20 23 32 33 40C42 47 41 55 33 58" stroke="url(#goldGrad)" stroke-width="2.6" stroke-linecap="round" opacity="0.9"/>
-          <path d="M35 16L46 11L42 25L31 30Z" fill="url(#silverGrad)"/>
-        </svg>
+      <div class="emblem-wrap">
+        <img src="./logo.jpg" alt="شعار صالة أبناء بوحجر 1 للحرير" class="logo-img" />
       </div>
       <div class="badge">الحسابات المصرفية المعتمدة</div>
       <h1>صالة أبناء بوحجر 1 للحرير</h1>
